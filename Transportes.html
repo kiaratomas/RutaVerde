@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruta Verde - Transportes amigables con el medio ambiente</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="index.html" class="logo">Ruta Verde</a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="Rutas.html" class="nav-link">Rutas</a></li>
+          <li><a href="Gastos.html" class="nav-link">Gastos</a></li>
+          <li><a href="Transportes.html" class="nav-link active" aria-current="page">Transportes</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <h1 class="page-title">Conoce las mejores opciones amigables con el medio ambiente</h1>
+
+    <section class="eco-cards-section" aria-label="Vehículos ecológicos disponibles">
+      <div class="eco-three-grid">
+        <article class="eco-vehicle-card">
+          <h2>Scooters</h2>
+          <p>Ágiles y eléctricos, ideales para trayectos urbanos cortos y medianos sin generar emisiones directas de carbono.</p>
+          <span class="tag-pill">0 g CO2 / km</span>
+        </article>
+
+        <article class="eco-vehicle-card">
+          <h2>Bicicletas</h2>
+          <p>El medio de transporte más saludable y sostenible. Aprovecha las ciclovías conectadas de la ciudad a costo cero.</p>
+          <span class="tag-pill">100% Eco-amigable</span>
+        </article>
+
+        <article class="eco-vehicle-card">
+          <h2>Patineta</h2>
+          <p>Ligera, compacta y fácil de combinar en tramos de última milla por vías recreativas y zonas peatonales permitidas.</p>
+          <span class="tag-pill">Cero emisiones</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="search-section" aria-labelledby="titulo-opciones-eco">
+      <h2 id="titulo-opciones-eco" class="section-subtitle">Opciones de viaje ecológico</h2>
+      <form class="route-form" action="#resultados-eco" method="get">
+        <div class="form-group">
+          <label for="eco-ubicacion">Ubicación</label>
+          <input type="text" id="eco-ubicacion" name="ubicacion" placeholder="Ingresa tu punto de partida" value="Av. La Marina 2000, San Miguel" required>
+        </div>
+
+        <div class="form-group">
+          <label for="eco-destino">Destino</label>
+          <input type="text" id="eco-destino" name="destino" placeholder="Ingresa tu destino" value="Parque Kennedy, Miraflores" required>
+        </div>
+
+        <div class="form-action">
+          <button type="submit" class="btn-primary">Calcular ruta ecológica</button>
+        </div>
+      </form>
+
+      <div id="resultados-eco" class="eco-results-list">
+        <article class="eco-result-item">
+          <div class="eco-result-header">
+            <h3>Recorrido en Bicicleta - Ciclovía Costanera y Malecón</h3>
+            <span class="badge-highlight">Ahorro de 1.8 kg de CO2</span>
+          </div>
+          <ul class="eco-detail-specs">
+            <li><strong>Distancia total:</strong> 8.4 km por ciclovía segregada</li>
+            <li><strong>Tiempo estimado:</strong> 26 minutos</li>
+            <li><strong>Costo estimado:</strong> S/ 0.00 (Bicicleta propia) o S/ 3.50 (Sistema de bicicleta compartida)</li>
+            <li><strong>Beneficio ambiental:</strong> Evita el 100% de gases contaminantes y reduce la congestión vehicular.</li>
+          </ul>
+        </article>
+
+        <article class="eco-result-item">
+          <div class="eco-result-header">
+            <h3>Recorrido en Scooter Eléctrico - Ruta Av. Brasil / Malecón</h3>
+            <span class="badge-standard">Ahorro de 1.6 kg de CO2</span>
+          </div>
+          <ul class="eco-detail-specs">
+            <li><strong>Distancia total:</strong> 8.1 km por carriles de micromovilidad</li>
+            <li><strong>Tiempo estimado:</strong> 22 minutos</li>
+            <li><strong>Costo estimado:</strong> S/ 6.50 por viaje</li>
+            <li><strong>Beneficio ambiental:</strong> Consumo energético mínimo y cero ruido urbano.</li>
+          </ul>
+        </article>
+
+        <article class="eco-result-item">
+          <div class="eco-result-header">
+            <h3>Recorrido en Patineta - Tramo Recreativo Malecón</h3>
+            <span class="badge-standard">Ahorro de 1.8 kg de CO2</span>
+          </div>
+          <ul class="eco-detail-specs">
+            <li><strong>Distancia total:</strong> 8.4 km por sendero continuo</li>
+            <li><strong>Tiempo estimado:</strong> 35 minutos</li>
+            <li><strong>Costo estimado:</strong> S/ 0.00</li>
+            <li><strong>Beneficio ambiental:</strong> Movilidad activa sin huella de carbono ni consumo eléctrico.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="impact-section" aria-labelledby="titulo-impacto">
+      <h2 id="titulo-impacto" class="section-subtitle">Impacto de los transportes públicos al medio ambiente</h2>
+      <div class="impact-four-grid">
+        <article class="impact-card">
+          <h3>Emisiones de CO2</h3>
+          <p>Un autobús diésel convencional emite en promedio entre 800 g y 1,100 g de CO2 por kilómetro recorrido en tráfico urbano.</p>
+        </article>
+
+        <article class="impact-card">
+          <h3>Contaminación acústica</h3>
+          <p>El tráfico motorizado genera niveles superiores a 75 decibeles, afectando la salud auditiva y el descanso en zonas residenciales.</p>
+        </article>
+
+        <article class="impact-card">
+          <h3>Partículas PM2.5</h3>
+          <p>La combustión de combustibles fósiles libera micropartículas suspendidas que deterioran la calidad del aire que respiramos.</p>
+        </article>
+
+        <article class="impact-card">
+          <h3>Alternativas limpias</h3>
+          <p>Reemplazar 3 viajes semanales por bicicleta o scooter reduce más de 250 kg de emisiones contaminantes al año por persona.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Ruta Verde. Todos los derechos reservados.</p>
+      <ul class="social-links" aria-label="Redes sociales">
+        <li><a href="#facebook">Facebook</a></li>
+        <li><a href="#instagram">Instagram</a></li>
+        <li><a href="#x">X (Twitter)</a></li>
+        <li><a href="#linkedin">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

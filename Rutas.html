@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruta Verde - Conoce tu ruta ideal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="index.html" class="logo">Ruta Verde</a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="Rutas.html" class="nav-link active" aria-current="page">Rutas</a></li>
+          <li><a href="Gastos.html" class="nav-link">Gastos</a></li>
+          <li><a href="Transportes.html" class="nav-link">Transportes</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <h1 class="page-title">Conoce tu ruta ideal</h1>
+
+    <section class="search-section" aria-label="Buscador de rutas">
+      <form class="route-form" action="#resultados-rutas" method="get">
+        <div class="form-group">
+          <label for="ubicacion-actual">Ubicación actual</label>
+          <input type="text" id="ubicacion-actual" name="ubicacion" placeholder="Ej. Av. La Marina 2000, San Miguel" value="Av. La Marina 2000, San Miguel" required>
+        </div>
+
+        <div class="form-group">
+          <label for="destino-ruta">Destino</label>
+          <input type="text" id="destino-ruta" name="destino" placeholder="Ej. Parque Kennedy, Miraflores" value="Parque Kennedy, Miraflores" required>
+        </div>
+
+        <div class="form-action">
+          <button type="submit" class="btn-primary">Buscar rutas</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="resultados-rutas" class="routes-results-section" aria-labelledby="titulo-resultados">
+      <h2 id="titulo-resultados" class="section-subtitle">Opciones de rutas y transportes disponibles</h2>
+
+      <article class="route-card route-best">
+        <div class="route-header">
+          <div>
+            <span class="badge-highlight">Ruta más corta y recomendada</span>
+            <h3 class="route-name">Corredor Rojo 201 + Alimentador Express</h3>
+          </div>
+          <div class="route-quick-info">
+            <span class="tag-pill">28 min</span>
+            <span class="tag-pill">S/ 2.35</span>
+          </div>
+        </div>
+
+        <details class="route-details" open>
+          <summary>Ver detalles completos de la ruta</summary>
+          <div class="details-body">
+            <ul>
+              <li><strong>Horarios de operación:</strong> 05:00 a.m. - 11:30 p.m. (Frecuencia cada 5 min)</li>
+              <li><strong>Tiempo estimado de llegada:</strong> 28 minutos (Llegada aprox. 08:28 a.m.)</li>
+              <li><strong>Accesibilidad para personas con discapacidad:</strong> Sí, unidades con rampa hidráulica, piso bajo y espacio reservado para silla de ruedas.</li>
+              <li><strong>Tarifa general:</strong> S/ 2.35 (Medio pasaje: S/ 1.17)</li>
+              <li><strong>Paraderos clave:</strong> Paradero Escardó &rarr; Óvalo Gutiérrez &rarr; Paradero Sucre.</li>
+            </ul>
+          </div>
+        </details>
+      </article>
+
+      <article class="route-card">
+        <div class="route-header">
+          <div>
+            <span class="badge-standard">Opción alternativa</span>
+            <h3 class="route-name">Línea Urbana 405 - Vía Circuito de Playas</h3>
+          </div>
+          <div class="route-quick-info">
+            <span class="tag-pill">36 min</span>
+            <span class="tag-pill">S/ 2.00</span>
+          </div>
+        </div>
+
+        <details class="route-details">
+          <summary>Ver detalles completos de la ruta</summary>
+          <div class="details-body">
+            <ul>
+              <li><strong>Horarios de operación:</strong> 05:30 a.m. - 11:00 p.m. (Frecuencia cada 10 min)</li>
+              <li><strong>Tiempo estimado de llegada:</strong> 36 minutos (Llegada aprox. 08:36 a.m.)</li>
+              <li><strong>Accesibilidad para personas con discapacidad:</strong> Parcial, cuenta con asientos preferenciales pero acceso con escalón estándar.</li>
+              <li><strong>Tarifa general:</strong> S/ 2.00 (Medio pasaje: S/ 1.00)</li>
+              <li><strong>Paraderos clave:</strong> Av. Universitaria &rarr; Bajada Bertolotto &rarr; Av. Pardo.</li>
+            </ul>
+          </div>
+        </details>
+      </article>
+
+      <article class="route-card">
+        <div class="route-header">
+          <div>
+            <span class="badge-standard">Opción combinada</span>
+            <h3 class="route-name">Bus Troncal Metropolitano + Ruta Alimentadora</h3>
+          </div>
+          <div class="route-quick-info">
+            <span class="tag-pill">42 min</span>
+            <span class="tag-pill">S/ 3.20</span>
+          </div>
+        </div>
+
+        <details class="route-details">
+          <summary>Ver detalles completos de la ruta</summary>
+          <div class="details-body">
+            <ul>
+              <li><strong>Horarios de operación:</strong> 05:00 a.m. - 11:45 p.m. (Frecuencia cada 4 min)</li>
+              <li><strong>Tiempo estimado de llegada:</strong> 42 minutos (Llegada aprox. 08:42 a.m.)</li>
+              <li><strong>Accesibilidad para personas con discapacidad:</strong> Sí, estaciones con ascensores, rampas y buses nivelados con plataforma.</li>
+              <li><strong>Tarifa general:</strong> S/ 3.20 (Tarifa integrada)</li>
+              <li><strong>Paraderos clave:</strong> Estación Central &rarr; Estación Ricardo Palma &rarr; Av. Diagonal.</li>
+            </ul>
+          </div>
+        </details>
+      </article>
+    </section>
+
+    <section class="cta-banner-section" aria-label="Control de gastos">
+      <div class="cta-banner">
+        <div>
+          <h2>¿Quieres llevar el control de lo que gastas en tus viajes?</h2>
+          <p>Revisa el resumen diario, semanal y mensual de tus tarifas de transporte.</p>
+        </div>
+        <a href="Gastos.html" class="btn-primary">Conoce tus gastos</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Ruta Verde. Todos los derechos reservados.</p>
+      <ul class="social-links" aria-label="Redes sociales">
+        <li><a href="#facebook">Facebook</a></li>
+        <li><a href="#instagram">Instagram</a></li>
+        <li><a href="#x">X (Twitter)</a></li>
+        <li><a href="#linkedin">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

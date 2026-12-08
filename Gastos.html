@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruta Verde - Conoce tus Gastos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="index.html" class="logo">Ruta Verde</a>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="Rutas.html" class="nav-link">Rutas</a></li>
+          <li><a href="Gastos.html" class="nav-link active" aria-current="page">Gastos</a></li>
+          <li><a href="Transportes.html" class="nav-link">Transportes</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <h1 class="page-title">Conoce tus Gastos</h1>
+
+    <section class="expense-section" aria-labelledby="titulo-hoy">
+      <h2 id="titulo-hoy" class="section-subtitle">Hoy</h2>
+      <div class="table-wrapper">
+        <table class="expense-table">
+          <thead>
+            <tr>
+              <th>Ruta realizada</th>
+              <th>Horario</th>
+              <th>Tarifa gastada</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Corredor Rojo 201 (San Miguel &rarr; Miraflores)</td>
+              <td>08:15 a.m.</td>
+              <td><strong>S/ 2.35</strong></td>
+            </tr>
+            <tr>
+              <td>Corredor Rojo 201 (Miraflores &rarr; San Miguel)</td>
+              <td>06:20 p.m.</td>
+              <td><strong>S/ 2.35</strong></td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2"><strong>Total gastado hoy</strong></td>
+              <td><strong>S/ 4.70</strong></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <section class="expense-section" aria-labelledby="titulo-semana">
+      <h2 id="titulo-semana" class="section-subtitle">Esta semana</h2>
+      <div class="table-wrapper">
+        <table class="expense-table">
+          <thead>
+            <tr>
+              <th>Día y Ruta realizada</th>
+              <th>Horario</th>
+              <th>Tarifa gastada</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Lunes - Corredor Rojo 201 (Ida y vuelta)</td>
+              <td>08:10 a.m. / 06:15 p.m.</td>
+              <td><strong>S/ 4.70</strong></td>
+            </tr>
+            <tr>
+              <td>Martes - Línea Urbana 405 (Ida y vuelta)</td>
+              <td>08:05 a.m. / 06:30 p.m.</td>
+              <td><strong>S/ 4.00</strong></td>
+            </tr>
+            <tr>
+              <td>Miércoles - Metropolitano Troncal (Ida y vuelta)</td>
+              <td>07:50 a.m. / 06:10 p.m.</td>
+              <td><strong>S/ 6.40</strong></td>
+            </tr>
+            <tr>
+              <td>Jueves - Corredor Rojo 201 (Ida y vuelta)</td>
+              <td>08:15 a.m. / 06:20 p.m.</td>
+              <td><strong>S/ 4.70</strong></td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2"><strong>Total gastado esta semana</strong></td>
+              <td><strong>S/ 19.80</strong></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <section class="expense-section" aria-labelledby="titulo-mes">
+      <h2 id="titulo-mes" class="section-subtitle">Este mes</h2>
+      <div class="monthly-layout">
+        <div class="monthly-highlight-card">
+          <span class="monthly-label">Gasto general del mes</span>
+          <p class="monthly-amount">S/ 94.50</p>
+          <p class="monthly-note">Acumulado de 38 viajes registrados en transporte público durante el mes actual.</p>
+        </div>
+
+        <div class="monthly-details-box">
+          <details class="route-details" open>
+            <summary>Desplegar todos los gastos detallados del mes</summary>
+            <div class="details-body">
+              <ul class="monthly-breakdown-list">
+                <li>
+                  <span><strong>Semana 1:</strong> 10 viajes (Corredor Rojo 201 y Línea 405) - Horario mañana y tarde</span>
+                  <strong>S/ 23.50</strong>
+                </li>
+                <li>
+                  <span><strong>Semana 2:</strong> 10 viajes (Corredor Rojo 201 y Metropolitano) - Horario mañana y tarde</span>
+                  <strong>S/ 26.80</strong>
+                </li>
+                <li>
+                  <span><strong>Semana 3:</strong> 10 viajes (Línea Urbana 405 y Corredor Rojo) - Horario mañana y tarde</span>
+                  <strong>S/ 24.40</strong>
+                </li>
+                <li>
+                  <span><strong>Semana 4 (en curso):</strong> 8 viajes registrados hasta la fecha</span>
+                  <strong>S/ 19.80</strong>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Ruta Verde. Todos los derechos reservados.</p>
+      <ul class="social-links" aria-label="Redes sociales">
+        <li><a href="#facebook">Facebook</a></li>
+        <li><a href="#instagram">Instagram</a></li>
+        <li><a href="#x">X (Twitter)</a></li>
+        <li><a href="#linkedin">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
